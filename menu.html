@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menü | Lume Art Coffee & Social Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Lume Art <span class="logo-highlight">Coffee</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+                <li><a href="menu.html" class="nav-link active">Menü</a></li>
+                <li><a href="index.html#about" class="nav-link">Hakkımızda</a></li>
+                <li><a href="index.html#art" class="nav-link">Sanat Atölyesi</a></li>
+                <li><a href="index.html#contact" class="nav-link">İletişim</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menü">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Menu Hero -->
+    <section class="menu-hero">
+        <div class="menu-hero-overlay"></div>
+        <div class="menu-hero-content">
+            <span class="hero-badge fade-up">✦ Lume Art Coffee</span>
+            <h1 class="hero-title fade-up">Lezzet <span class="hero-highlight">Dünyamız</span></h1>
+            <p class="hero-desc fade-up">En kaliteli çekirdeklerden, en özel tariflerle hazırlanan içecek ve lezzetlerimiz</p>
+        </div>
+    </section>
+
+    <!-- Menu Content -->
+    <section class="menu-page-section">
+        <div class="container">
+            <div class="menu-filters fade-up">
+                <button class="filter-btn active" data-filter="all">Tümü</button>
+                <button class="filter-btn" data-filter="espresso">☕ Espresso Bar</button>
+                <button class="filter-btn" data-filter="brew">🫖 Brew Bar</button>
+                <button class="filter-btn" data-filter="tea">🍵 Tea Bar</button>
+                <button class="filter-btn" data-filter="ice">🧊 Ice Drink Bar</button>
+                <button class="filter-btn" data-filter="soft">🥤 Soft Drink</button>
+                <button class="filter-btn" data-filter="extra">➕ Ekstra</button>
+            </div>
+
+            <!-- ESPRESSO BAR -->
+            <div class="menu-category fade-up" data-cat="espresso">
+                <div class="category-header">
+                    <h2>☕ Espresso Bar</h2>
+                    <div class="category-line"></div>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-list-item">
+                        <div class="mli-name">Espresso</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺90 <small>Hot</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Americano</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺150 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺160 <small>Cold</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Cortado</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺140 <small>Hot</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Latte</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺170 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺180 <small>Cold</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Cappuccino</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺170 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺180 <small>Cold</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Flat White</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺180 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺190 <small>Cold</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Caramel Latte</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺180 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺190 <small>Cold</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Vanilla Latte</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺180 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺190 <small>Cold</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Mocha Latte</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺180 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺190 <small>Cold</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">W. Mocha Latte</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺180 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺190 <small>Cold</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Türk Kahvesi</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺130 <small>Hot</small></span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BREW BAR -->
+            <div class="menu-category fade-up" data-cat="brew">
+                <div class="category-header">
+                    <h2>🫖 Brew Bar</h2>
+                    <div class="category-line"></div>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-list-item">
+                        <div class="mli-name">Filtre</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺140 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺150 <small>Cold</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">V60</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺170 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺180 <small>Cold</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Chemex</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺170 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺180 <small>Cold</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Cold Brew</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price cold">₺180 <small>Cold</small></span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TEA BAR -->
+            <div class="menu-category fade-up" data-cat="tea">
+                <div class="category-header">
+                    <h2>🍵 Tea Bar</h2>
+                    <div class="category-line"></div>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-list-item">
+                        <div class="mli-name">Early Grey (Çay)</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺50 <small>Hot</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Bitki Çayları</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺130 <small>Hot</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Matcha Latte</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺200 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺210 <small>Cold</small></span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Strawberry Matcha L.</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺220 <small>Hot</small></span><span class="mli-sep">/</span><span class="mli-price cold">₺230 <small>Cold</small></span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ICE DRINK BAR -->
+            <div class="menu-category fade-up" data-cat="ice">
+                <div class="category-header">
+                    <h2>🧊 Ice Drink Bar</h2>
+                    <div class="category-line"></div>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-list-item">
+                        <div class="mli-name">Lume Lime</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price cold">₺170</span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Limonata</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price cold">₺150</span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Çilekli Limonata</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price cold">₺170</span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Blue Limonata</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price cold">₺170</span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Çilekli Bubble Tea</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price cold">₺150</span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Mango Bubble Tea</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price cold">₺150</span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Yaban Mersinli Bubble Tea</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price cold">₺150</span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Berry Hibiscus</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price cold">₺160</span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Red Bull</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price cold">₺150</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SOFT DRINK -->
+            <div class="menu-category fade-up" data-cat="soft">
+                <div class="category-header">
+                    <h2>🥤 Soft Drink</h2>
+                    <div class="category-line"></div>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-list-item">
+                        <div class="mli-name">Su</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺30</span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Soda</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺70</span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Churchill</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">₺110</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EKSTRA -->
+            <div class="menu-category fade-up" data-cat="extra">
+                <div class="category-header">
+                    <h2>➕ Ekstra</h2>
+                    <div class="category-line"></div>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-list-item">
+                        <div class="mli-name">Vegan Süt</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">+₺20</span></div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="mli-name">Şurup</div>
+                        <div class="mli-dots"></div>
+                        <div class="mli-prices"><span class="mli-price">+₺20</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">Lume Art <span class="logo-highlight">Coffee</span></span>
+                    </a>
+                    <p>Her yudumda sanat, her anda huzur. Lume Art Coffee ile kahve kültürünü yeniden keşfedin.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Hızlı Linkler</h4>
+                    <ul>
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="menu.html">Menü</a></li>
+                        <li><a href="index.html#about">Hakkımızda</a></li>
+                        <li><a href="index.html#contact">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Çalışma Saatleri</h4>
+                    <ul>
+                        <li>Her gün: 10:00 - 23:00</li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Bülten</h4>
+                    <p>Kampanya ve etkinliklerden haberdar olun.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="E-posta adresiniz" required>
+                        <button type="submit">→</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lume Art Coffee. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="menu.js"></script>
+</body>
+</html>

@@ -287,10 +287,46 @@
 @media (max-width: 768px) {
     .menu-hero {
         height: 35vh;
+        min-height: 250px;
+    }
+
+    .menu-hero-content .hero-title {
+        font-size: clamp(1.8rem, 6vw, 3rem);
+    }
+
+    .menu-hero-content .hero-desc {
+        font-size: 0.9rem;
+        padding: 0 10px;
+    }
+
+    .menu-page-section {
+        padding: 40px 0 80px;
+    }
+
+    .menu-page-section .menu-filters {
+        gap: 6px;
+        padding: 12px 0 20px;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+    .menu-page-section .menu-filters::-webkit-scrollbar {
+        display: none;
+    }
+
+    .menu-page-section .filter-btn {
+        padding: 8px 14px;
+        font-size: 0.8rem;
+        white-space: nowrap;
+        flex-shrink: 0;
     }
 
     .menu-list-item {
-        padding: 14px 20px;
+        padding: 14px 18px;
     }
 
     .mli-name {
@@ -298,24 +334,44 @@
     }
 
     .mli-price {
-        font-size: 0.82rem;
+        font-size: 0.8rem;
         padding: 4px 10px;
     }
 
-    .menu-page-section .menu-filters {
-        gap: 6px;
+    .mli-price small {
+        font-size: 0.6rem;
     }
 
-    .menu-page-section .filter-btn {
-        padding: 8px 14px;
-        font-size: 0.8rem;
+    .mli-sep {
+        font-size: 0.75rem;
+    }
+
+    .menu-category {
+        margin-bottom: 40px;
+    }
+
+    .category-header {
+        margin-bottom: 20px;
+    }
+
+    .category-header h2 {
+        font-size: 1.3rem;
     }
 }
 
 @media (max-width: 480px) {
+    .menu-hero {
+        height: 30vh;
+        min-height: 220px;
+    }
+
+    .menu-list {
+        border-radius: var(--radius-lg);
+    }
+
     .menu-list-item {
-        padding: 12px 16px;
-        flex-wrap: wrap;
+        padding: 12px 14px;
+        gap: 8px;
     }
 
     .mli-dots {
@@ -324,9 +380,34 @@
 
     .mli-name {
         flex: 1;
+        font-size: 0.88rem;
+    }
+
+    .mli-prices {
+        gap: 4px;
+    }
+
+    .mli-price {
+        font-size: 0.75rem;
+        padding: 3px 8px;
     }
 
     .category-header h2 {
-        font-size: 1.2rem;
+        font-size: 1.15rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .menu-list-item {
+        padding: 10px 12px;
+    }
+
+    .mli-name {
+        font-size: 0.82rem;
+    }
+
+    .mli-price {
+        font-size: 0.7rem;
+        padding: 3px 7px;
     }
 }

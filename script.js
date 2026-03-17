@@ -12,17 +12,38 @@ window.addEventListener('scroll', () => {
 });
 
 // ========== Mobile Menu ==========
+// Create overlay for mobile menu
+const menuOverlay = document.createElement('div');
+menuOverlay.className = 'menu-overlay';
+document.body.appendChild(menuOverlay);
+
+function openMobileMenu() {
+    hamburger.classList.add('active');
+    navLinks.classList.add('open');
+    menuOverlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeMobileMenu() {
+    hamburger.classList.remove('active');
+    navLinks.classList.remove('open');
+    menuOverlay.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
 hamburger.addEventListener('click', () => {
-    hamburger.classList.toggle('active');
-    navLinks.classList.toggle('open');
+    if (navLinks.classList.contains('open')) {
+        closeMobileMenu();
+    } else {
+        openMobileMenu();
+    }
 });
+
+menuOverlay.addEventListener('click', closeMobileMenu);
 
 // Close mobile menu on link click
 navLinks.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-        hamburger.classList.remove('active');
-        navLinks.classList.remove('open');
-    });
+    link.addEventListener('click', closeMobileMenu);
 });
 
 // ========== Active Nav Link on Scroll ==========
